@@ -62,16 +62,6 @@ This theme was built using an AI-first mindset:
 
 **Key Insight**: AI is a powerful co-pilot, but human oversight and expertise are essential for quality code.
 
-## 📸 Screenshots
-
-### Portfolio Grid
-
-![Portfolio showing 3 projects in a responsive grid]
-
-### Single Project Page
-
-![Individual project page with full details]
-
 ## 🎓 What I Learned
 
 - WordPress template hierarchy and theme development
